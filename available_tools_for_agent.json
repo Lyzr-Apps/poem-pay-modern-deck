@@ -1,0 +1,239 @@
+[
+    {
+        "tool_name": "clickup",
+        "tool_source": "composio",
+        "actions": [],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/clickup.png"
+    },
+    {
+        "tool_name": "perplexityai",
+        "tool_source": "composio",
+        "actions": [],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master//perplexity.jpeg"
+    },
+    {
+        "tool_name": "gmail",
+        "tool_source": "composio",
+        "actions": [
+            "GMAIL_FETCH_EMAILS",
+            "GMAIL_GET_CONTACTS",
+            "GMAIL_REPLY_TO_THREAD",
+            "GMAIL_SEARCH_PEOPLE",
+            "GMAIL_SEND_EMAIL"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/gmail.svg"
+    },
+    {
+        "tool_name": "slack",
+        "tool_source": "composio",
+        "actions": [
+            "SLACK_ADD_REACTION_TO_AN_ITEM",
+            "SLACK_CREATE_A_REMINDER",
+            "SLACK_FETCH_CONVERSATION_HISTORY",
+            "SLACK_LIST_ALL_SLACK_TEAM_CHANNELS_WITH_VARIOUS_FILTERS",
+            "SLACK_LIST_ALL_SLACK_TEAM_USERS_WITH_PAGINATION",
+            "SLACK_REMOVE_REACTION_FROM_ITEM",
+            "SLACK_SCHEDULES_A_MESSAGE_TO_A_CHANNEL_AT_A_SPECIFIED_TIME",
+            "SLACK_SEARCH_FOR_MESSAGES_WITH_QUERY",
+            "SLACK_SENDS_A_MESSAGE_TO_A_SLACK_CHANNEL",
+            "SLACK_UPDATES_A_SLACK_MESSAGE"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/slack.svg"
+    },
+    {
+        "tool_name": "googlecalendar",
+        "tool_source": "composio",
+        "actions": [
+            "GOOGLECALENDAR_CREATE_EVENT",
+            "GOOGLECALENDAR_DELETE_EVENT",
+            "GOOGLECALENDAR_FIND_EVENT",
+            "GOOGLECALENDAR_FIND_FREE_SLOTS",
+            "GOOGLECALENDAR_GET_CALENDAR",
+            "GOOGLECALENDAR_GET_CURRENT_DATE_TIME",
+            "GOOGLECALENDAR_LIST_CALENDARS",
+            "GOOGLECALENDAR_REMOVE_ATTENDEE",
+            "GOOGLECALENDAR_UPDATE_EVENT"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/google-calendar.svg"
+    },
+    {
+        "tool_name": "calendly",
+        "tool_source": "composio",
+        "actions": [
+            "CALENDLY_CANCEL_EVENT",
+            "CALENDLY_CREATE_ONE_OFF_EVENT_TYPE",
+            "CALENDLY_GET_CURRENT_USER",
+            "CALENDLY_GET_USER",
+            "CALENDLY_LIST_EVENTS",
+            "CALENDLY_LIST_USER_AVAILABILITY_SCHEDULES",
+            "CALENDLY_LIST_USER_BUSY_TIMES"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/calendly.svg"
+    },
+    {
+        "tool_name": "twitter",
+        "tool_source": "composio",
+        "actions": [
+            "TWITTER_CREATION_OF_A_POST",
+            "TWITTER_FOLLOW_USER",
+            "TWITTER_POST_DELETE_BY_POST_ID",
+            "TWITTER_POST_LOOKUP_BY_POST_ID",
+            "TWITTER_RECENT_SEARCH",
+            "TWITTER_USER_LOOKUP_BY_USERNAME",
+            "TWITTER_USER_LOOKUP_ME"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/twitter.png"
+    },
+    {
+        "tool_name": "notion",
+        "tool_source": "composio",
+        "actions": [
+            "NOTION_ADD_PAGE_CONTENT",
+            "NOTION_CREATE_NOTION_PAGE",
+            "NOTION_DELETE_BLOCK",
+            "NOTION_FETCH_COMMENTS",
+            "NOTION_FETCH_ROW",
+            "NOTION_GET_ABOUT_ME",
+            "NOTION_GET_ABOUT_USER",
+            "NOTION_LIST_USERS"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/notion.svg"
+    },
+    {
+        "tool_name": "github",
+        "tool_source": "composio",
+        "actions": [
+            "GITHUB_CREATE_AN_ISSUE",
+            "GITHUB_CREATE_A_PULL_REQUEST",
+            "GITHUB_GET_A_PULL_REQUEST",
+            "GITHUB_LIST_BRANCHES",
+            "GITHUB_LIST_COMMITS",
+            "GITHUB_LIST_PULL_REQUESTS",
+            "GITHUB_LIST_REPOSITORY_ISSUES",
+            "GITHUB_STAR_A_REPOSITORY_FOR_THE_AUTHENTICATED_USER"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/github.png"
+    },
+    {
+        "tool_name": "discord",
+        "tool_source": "composio",
+        "actions": [
+            "DISCORD_GET_MY_USER",
+            "DISCORD_LIST_MY_CONNECTIONS"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/discord.svg"
+    },
+    {
+        "tool_name": "outlook",
+        "tool_source": "composio",
+        "actions": [
+            "OUTLOOK_OUTLOOK_CALENDAR_CREATE_EVENT",
+            "OUTLOOK_OUTLOOK_CREATE_CONTACT",
+            "OUTLOOK_OUTLOOK_CREATE_DRAFT",
+            "OUTLOOK_OUTLOOK_GET_CONTACT",
+            "OUTLOOK_OUTLOOK_GET_EVENT",
+            "OUTLOOK_OUTLOOK_GET_PROFILE",
+            "OUTLOOK_OUTLOOK_LIST_EVENTS",
+            "OUTLOOK_OUTLOOK_LIST_MESSAGES",
+            "OUTLOOK_OUTLOOK_REPLY_EMAIL",
+            "OUTLOOK_OUTLOOK_SEND_EMAIL",
+            "OUTLOOK_OUTLOOK_UPDATE_EMAIL"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/Outlook%20SVG%20Icon.svg"
+    },
+    {
+        "tool_name": "youtube",
+        "tool_source": "composio",
+        "actions": [
+            "YOUTUBE_LIST_CAPTION_TRACK",
+            "YOUTUBE_LIST_CHANNEL_VIDEOS",
+            "YOUTUBE_LIST_USER_PLAYLISTS",
+            "YOUTUBE_LIST_USER_SUBSCRIPTIONS",
+            "YOUTUBE_SEARCH_YOU_TUBE",
+            "YOUTUBE_SUBSCRIBE_CHANNEL",
+            "YOUTUBE_VIDEO_DETAILS"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/youtube.svg"
+    },
+    {
+        "tool_name": "googletasks",
+        "tool_source": "composio",
+        "actions": [
+            "GOOGLETASKS_CLEAR_TASKS",
+            "GOOGLETASKS_CREATE_TASK_LIST",
+            "GOOGLETASKS_DELETE_TASK",
+            "GOOGLETASKS_DELETE_TASK_LIST",
+            "GOOGLETASKS_GET_TASK",
+            "GOOGLETASKS_GET_TASK_LIST",
+            "GOOGLETASKS_INSERT_TASK",
+            "GOOGLETASKS_LIST_TASKS",
+            "GOOGLETASKS_LIST_TASK_LISTS",
+            "GOOGLETASKS_PATCH_TASK",
+            "GOOGLETASKS_PATCH_TASK_LIST"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master//google-tasks.png"
+    },
+    {
+        "tool_name": "hubspot",
+        "tool_source": "composio",
+        "actions": [
+            "HUBSPOT_CREATE_CONTACT_OBJECT_WITH_PROPERTIES",
+            "HUBSPOT_LIST_CONTACTS_PAGE",
+            "HUBSPOT_PARTIALLY_UPDATE_CONTACT_USING_CONTACT_ID",
+            "HUBSPOT_READ_CRM_CONTACT_BY_ID",
+            "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/hubspot.webp"
+    },
+    {
+        "tool_name": "apollo",
+        "tool_source": "composio",
+        "actions": [
+            "APOLLO_PEOPLE_ENRICHMENT"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/apollo.jpg"
+    },
+    {
+        "tool_name": "composio_search",
+        "tool_source": "composio",
+        "actions": [
+            "COMPOSIO_SEARCH_DUCK_DUCK_GO_SEARCH",
+            "COMPOSIO_SEARCH_EVENT_SEARCH",
+            "COMPOSIO_SEARCH_EXA_SIMILARLINK",
+            "COMPOSIO_SEARCH_FINANCE_SEARCH",
+            "COMPOSIO_SEARCH_GOOGLE_MAPS_SEARCH",
+            "COMPOSIO_SEARCH_IMAGE_SEARCH",
+            "COMPOSIO_SEARCH_NEWS_SEARCH",
+            "COMPOSIO_SEARCH_SCHOLAR_SEARCH",
+            "COMPOSIO_SEARCH_SEARCH",
+            "COMPOSIO_SEARCH_SHOPPING_SEARCH",
+            "COMPOSIO_SEARCH_TAVILY_SEARCH",
+            "COMPOSIO_SEARCH_TRENDS_SEARCH"
+        ],
+        "icon": "https://cdn.jsdelivr.net/gh/ComposioHQ/open-logos@master/composio-logo.png"
+    },
+    {
+        "tool_name": "HACKERNEWS",
+        "tool_source": "aci",
+        "actions": [
+            "HACKERNEWS__TOP_STORIES_GET",
+            "HACKERNEWS__ITEM_GET",
+            "HACKERNEWS__USER_GET",
+            "HACKERNEWS__USER_STORIES_GET",
+            "HACKERNEWS__USER_RECEIVED_GET"
+        ],
+        "icon": "https://raw.githubusercontent.com/aipotheosis-labs/aipolabs-icons/refs/heads/main/apps/hackernews.png"
+    },
+    {
+        "tool_name": "ARXIV",
+        "tool_source": "aci",
+        "actions": [
+            "ARXIV__SEARCH_PAPERS",
+            "ARXIV__GET_PAPER_METADATA",
+            "ARXIV__DOWNLOAD_PAPER",
+            "ARXIV__GET_CATEGORIES",
+            "ARXIV__GET_DAILY_UPDATES"
+        ],
+        "icon": "https://raw.githubusercontent.com/aipotheosis-labs/aipolabs-icons/refs/heads/main/apps/arxiv.svg"
+    },
+]
