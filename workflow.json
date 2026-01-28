@@ -1,0 +1,26 @@
+{
+  "workflow_name": "PoemPay",
+  "workflow_description": "AI Poem Generator with Payment Gate - Users pay $1 via Stripe to generate fun, humorous poems on custom topics",
+  "agents": [
+    {
+      "agent_type": "Single",
+      "agent_name": "Poem Generator Agent",
+      "agent_id": "697a740ba510675ab67a006a",
+      "description": "Generates fun, light-hearted, and humorous poems based on user-provided custom topics. Creates engaging, playful verses with witty wordplay and a cheerful tone.",
+      "tools": "N/A",
+      "trigger": "Pay $1 & Generate Poem button (after Stripe payment success)",
+      "provider": "OpenAI",
+      "model": "gpt-4o-mini",
+      "temperature": 0.8,
+      "top_p": 0.95
+    }
+  ],
+  "integrations": [
+    {
+      "name": "Stripe",
+      "type": "Custom Integration",
+      "actions": ["Create Payment Intent", "Process Payment"],
+      "used_by": "Frontend (pre-agent trigger)"
+    }
+  ]
+}

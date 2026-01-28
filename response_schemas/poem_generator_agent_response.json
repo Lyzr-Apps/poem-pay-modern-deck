@@ -1,0 +1,24 @@
+{
+  "agent_name": "Poem Generator Agent",
+  "agent_id": "697a740ba510675ab67a006a",
+  "agent_purpose": "poem_generation",
+  "description": "Response schema for poem generation agent with poem text, topic, and style",
+  "response_schema": {
+    "poem": "string",
+    "topic": "string",
+    "style": "string"
+  },
+  "example_response": {
+    "poem": "In a garden where the daisies dance,  \nA bumblebee spies a chance,  \n\"Oh dear flower, so bright and fair,  \nWould you join me for a picnic spare?\"  \n\nThe flower giggled, \"Buzz away!  \nI\u2019m pollen-packed for a sunny day!  \nBut let's not forget the ants so spry,  \nThey\u2019ll crash the party, oh my, oh my!\"  \n\nThen came a ladybug, in a polka dot coat,  \n\u201cBumblebee, don\u2019t gloat, you're just a tiny mote!  \nGrab a cupcake, let's share a laugh,  \nBut save me the crumbs, or I'll do the math!\u201d  \n\nSo hive and bloom sang tunes of cheer,  \nIn a whimsical garden, joy held dear!  \nWith friends all around and no need to flee,  \nLife's a bash, oh so sweet, like honey in tea!",
+    "topic": "A picnic in a whimsical garden",
+    "style": "playful rhyming verse"
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T20:39:49.787020",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "poem": "In a garden where the daisies dance,  \nA bumblebee spies a chance,  \n\"Oh dear flower, so bright and fair,  \nWould you join me for a picnic spare?\"  \n\nThe flower giggled, \"Buzz away!  \nI\u2019m pollen-packed for a sunny day!  \nBut let's not forget the ants so spry,  \nThey\u2019ll crash the party, oh my, oh my!\"  \n\nThen came a ladybug, in a polka dot coat,  \n\u201cBumblebee, don\u2019t gloat, you're just a tiny mote!  \nGrab a cupcake, let's share a laugh,  \nBut save me the crumbs, or I'll do the math!\u201d  \n\nSo hive and bloom sang tunes of cheer,  \nIn a whimsical garden, joy held dear!  \nWith friends all around and no need to flee,  \nLife's a bash, oh so sweet, like honey in tea!",
+    "topic": "A picnic in a whimsical garden",
+    "style": "playful rhyming verse"
+  }
+}
